@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom New Tab</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <button id="settings-toggle" class="icon-btn">⚙️</button>
+
+    <div id="settings-panel" class="settings-panel">
+        <h3>Customize Homepage</h3>
+        <hr>
+        
+        <div class="setting-group">
+            <label for="custom-name">Your Name:</label>
+            <input type="text" id="custom-name" placeholder="Enter name...">
+        </div>
+
+        <div class="setting-group">
+            <label for="bg-color">Background Color:</label>
+            <input type="color" id="bg-color" value="#121212">
+        </div>
+
+        <div class="setting-group">
+            <label for="text-color">Text Color:</label>
+            <input type="color" id="text-color" value="#e0e0e0">
+        </div>
+
+        <div class="setting-group">
+            <label for="accent-color">Accent Color:</label>
+            <input type="color" id="accent-color" value="#1a73e8">
+        </div>
+
+        <button id="reset-btn">Reset Defaults</button>
+    </div>
+
+    <div class="container">
+        <header>
+            <h1 id="clock">00:00</h1>
+            <h2 id="greeting-container"><span id="greeting">Hello</span>, <span id="name-display">Friend</span></h2>
+        </header>
+
+        <form action="https://www.google.com/search" method="GET" class="search-form" id="search-bar">
+            <input type="text" name="q" placeholder="Search Google..." autocomplete="off" autofocus required>
+            <button type="submit" id="search-btn">Search</button>
+        </form>
+
+        <div class="shortcuts" id="shortcuts-container">
+            <a href="https://www.youtube.com" class="shortcut-card">YouTube</a>
+            <a href="https://www.github.com" class="shortcut-card">GitHub</a>
+            <a href="https://www.reddit.com" class="shortcut-card">Reddit</a>
+            <a href="https://news.google.com" class="shortcut-card">News</a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
